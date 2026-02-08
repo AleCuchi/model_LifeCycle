@@ -1,0 +1,4 @@
+.env
+logs/
+airflow.db
+simple_auth*
